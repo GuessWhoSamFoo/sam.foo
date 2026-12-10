@@ -25,18 +25,18 @@
   pageRef = "climbing"
   weight = 20
 
-[[main]]
-  name = "Tech"
-  parent = "Blog"
-  pageRef = "tech"
-  weight = 30
-
-[[main]]
-  name = "Life"
-  parent = "Blog"
-  pageRef = "life"
-  weight = 40
-
+# [[main]]
+#   name = "Tech"
+#   parent = "Blog"
+#   pageRef = "tech"
+#   weight = 30
+# 
+# [[main]]
+#   name = "Life"
+#   parent = "Blog"
+#   pageRef = "life"
+#   weight = 40
+# 
 #[[subnavigation]]
 #  name = "An interesting topic"
 #  pageRef = "tags/interesting-topic"
